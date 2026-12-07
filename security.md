@@ -192,6 +192,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*MY HERO ULTRA RUMBLE · Updated 2026-12-06 · Shared under the MIT License*
+*MY HERO ULTRA RUMBLE · Updated 2026-12-07 · Shared under the MIT License*
 
-<!-- last reviewed 2026-12-06 -->
+<!-- last reviewed 2026-12-07 -->
